@@ -10,8 +10,8 @@ I'm a Java-focused software engineer with experience in the EdTech industry, and
 
 **I am open to**:
 
-- software engineering roles,
-- research collaboration, and
+- research positions,
+- software engineering roles, and
 - open-source contributions.
 
 ## Skills:
@@ -45,22 +45,6 @@ I'm a Java-focused software engineer with experience in the EdTech industry, and
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=nD-ragQAAAAJ&hl=en&authuser=1)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-0511-4612)
 
-| [![Samin's GitHub stats](https://github-readme-stats.vercel.app/api?username=saminahsan&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true)](https://github.com/saminahsan/github-readme-stats) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=saminahsan&layout=compact&theme=buefy&hide_border=true)](https://github.com/saminahsan/github-readme-stats) |
-| --- | --- |
+<!-- | [![Samin's GitHub stats](https://github-stats-extended.vercel.app/api?username=saminahsan&show_icons=true&include_all_commits=true&theme=octocat&hide_border=true&hide=contribs&hide_rank=true&theme_light=light_github&theme_dark=dark_github)](https://github.com/saminahsan/github-stats-extended) | [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=saminahsan&layout=compact&theme=buefy&hide_border=true)](https://github.com/saminahsan/github-readme-stats) |
+| --- | --- | -->
 
-
-
-<!--
-**speedyGonzal0/speedyGonzal0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->

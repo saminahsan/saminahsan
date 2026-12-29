@@ -38,16 +38,14 @@ I'm a Java-focused software engineer with experience in the EdTech industry, and
 
 ## Connect with me:
 
-[![Website](https://img.shields.io/badge/website-12100E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saminahsan.github.io)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samin.ahsan1497@gmail.com)
+[![Website](https://img.shields.io/badge/website-12100E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saminahsan.github.io)
 [![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samin-ahsan/)
 [![GitHub](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saminahsan)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=nD-ragQAAAAJ&hl=en&authuser=1)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-0511-4612)
 
----
-
-![](https://komarev.com/ghpvc/?username=saminahsan&color=lightgrey&style=flat-square)
+![](https://komarev.com/ghpvc/?username=saminahsan&color=lightgrey&style=pixel)
 
 <!-- | [![Samin's GitHub stats](https://github-stats-extended.vercel.app/api?username=saminahsan&show_icons=true&include_all_commits=true&theme=octocat&hide_border=true&hide=contribs&hide_rank=true&theme_light=light_github&theme_dark=dark_github)](https://github.com/saminahsan/github-stats-extended) | [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=saminahsan&layout=compact&theme=buefy&hide_border=true)](https://github.com/saminahsan/github-readme-stats) |
 | --- | --- | -->
